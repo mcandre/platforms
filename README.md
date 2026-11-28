@@ -1,6 +1,6 @@
 # platforms: ISA Index
 
-[![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md) [![AI](https://badgen.net/static/ai/Gemini|assist?color=886fbf&icon=google-gemini)](AI-DECLARATION.md)
+[![GitHub Pages](https://badgen.net/static/gh/Homepage?icon=github&color=purple)](https://mcandre.github.io/platforms/) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md) [![AI](https://badgen.net/static/ai/Gemini|assist?color=886fbf&icon=google-gemini)](AI-DECLARATION.md)
 
 # GENERATOR
 
