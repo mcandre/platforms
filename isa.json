@@ -1,0 +1,88 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://raw.githubusercontent.com/mcandre/platforms/refs/heads/main/isa.json",
+    "title": "ISA",
+    "description": "Architecture Label",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "Authoritative name",
+            "type": "string",
+            "examples": [
+                "8086",
+                "loongarch64"
+            ]
+        },
+        "bitness": {
+            "description": "Memory bit width",
+            "type": "number",
+            "examples": [
+                16,
+                32,
+                64
+            ]
+        },
+        "context": {
+            "description": "Software component perspective",
+            "type": "string",
+            "examples": [
+                "AppImage",
+                "Debian",
+                "Docker",
+                "DragonFly BSD",
+                "FreeBSD",
+                "MS DOS",
+                "MSVC",
+                "NetBSD",
+                "OpenBSD",
+                "RHEL",
+                "TAR",
+                "ZIP"
+                "clang",
+                "gcc",
+                "iOS",
+                "macOS",
+                "uname",
+            ]
+        },
+        "port_tree": {
+            "description": "Repository ID",
+            "type": "string",
+            "examples": [
+                "aarch64",
+                "amd64",
+                "arm64",
+                "i686"
+                "loongarch64",
+                "riscv64",
+                "x86_64",
+            ]
+        },
+        "package": {
+            "description": "Package manifest ID",
+            "type": "string",
+            "examples": [
+                "386",
+                "Arm",
+                "Arm64",
+                "Intel",
+                "amd64",
+                "any",
+                "arm64",
+                "i686",
+                "loongarch64"
+                "noarch",
+                "riscv64",
+                "universal",
+                "x64"
+                "x86_64",
+            ]
+        }
+    },
+    "required": [
+        "bitness",
+        "context",
+        "id",
+        "package"
+    ]
+}
