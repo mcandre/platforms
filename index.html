@@ -88,13 +88,15 @@
       <div class="isa-actions">
         <button type="submit">Search</button>
         <button id="isa-reset" type="reset">Reset</button>
+        <button id="isa-upload-btn" type="button">Upload Dataset</button>
+        <input id="isa-upload-input" type="file" accept=".json,application/json" hidden />
         <span id="isa-status" class="isa-status" role="status" aria-live="polite">Loading ./index.min.json…</span>
       </div>
     </form>
 
-    <section class="isa-panel" aria-label="Search Results">
+    <section class="isa-panel" aria-label="ISA Results">
       <div class="isa-results-meta">
-        <strong id="isa-count">0 matches</strong>
+        <span id="isa-count">0 matches</span>
       </div>
       <div class="isa-table-wrap">
         <table class="isa-table">
@@ -112,7 +114,6 @@
       </div>
     </section>
   </main>
-
-  <script src="./app.min.js"></script>
+  <script src="./app.min.js" defer></script>
 </body>
 </html>
