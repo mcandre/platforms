@@ -5,23 +5,6 @@
     "description": "Architecture Label",
     "type": "object",
     "properties": {
-        "id": {
-            "description": "Authoritative name",
-            "type": "string",
-            "examples": [
-                "8086",
-                "loongarch64"
-            ]
-        },
-        "bitness": {
-            "description": "Memory bit width",
-            "type": "number",
-            "examples": [
-                16,
-                32,
-                64
-            ]
-        },
         "context": {
             "description": "Software component perspective",
             "type": "string",
@@ -43,6 +26,31 @@
                 "iOS",
                 "macOS",
                 "uname",
+            ]
+        },
+        "authoritative_id": {
+            "description": "Authoritative ID",
+            "type": "string",
+            "examples": [
+                "8086",
+                "loongarch64"
+            ]
+        },
+        "bitness": {
+            "description": "Memory bit width",
+            "type": "number",
+            "examples": [
+                16,
+                32,
+                64
+            ]
+        },
+        "endianness": {
+            "description": "Integer bit order",
+            "type": "string",
+            "examples": [
+                "BE",
+                "LE"
             ]
         },
         "port_tree": {

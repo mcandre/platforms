@@ -10,21 +10,12 @@
   <main class="isa-app">
     <header class="isa-header">
       <h1>ISA Index</h1>
-      <p>Chipset lookup by OS, programming language, and package notation, and more! <a href="https://github.com/mcandre/platforms">GitHub</a></p>
+      <p>Chipset lookup by OS, programming language, package notation, and more!<p>
+      <p>Source: <a href="https://github.com/mcandre/platforms">GitHub</a></p>
     </header>
 
     <form id="isa-form" class="isa-panel" aria-label="ISA Search Form">
       <div class="isa-grid">
-        <label class="isa-field">
-          <span>id</span>
-          <input id="f-id" name="id" type="text" placeholder="e.g. 8086, loongarch64" />
-        </label>
-
-        <label class="isa-field">
-          <span>bitness</span>
-          <input id="f-bitness" name="bitness" type="number" min="1" step="1" placeholder="16, 32, 64" />
-        </label>
-
         <label class="isa-field">
           <span>context</span>
           <input id="f-context" name="context" type="text" list="isa-context-list" placeholder="e.g. Debian, gcc, macOS" />
@@ -47,6 +38,21 @@
             <option value="macOS"></option>
             <option value="uname"></option>
           </datalist>
+        </label>
+
+        <label class="isa-field">
+          <span>authoritative_id</span>
+          <input id="f-authoritative-id" name="authoritative_id" type="text" placeholder="e.g. 8086, loongarch64" />
+        </label>
+
+        <label class="isa-field">
+          <span>bitness</span>
+          <input id="f-bitness" name="bitness" type="number" min="1" step="1" placeholder="16, 32, 64" />
+        </label>
+
+        <label class="isa-field">
+          <span>endianness</span>
+          <input id="f-endianness" name="endianness" type="text" placeholder="BE, LE" />
         </label>
 
         <label class="isa-field">
@@ -91,10 +97,12 @@
       </div>
 
       <div class="isa-actions">
-        <button type="submit">Search</button>
-        <button id="isa-reset" type="reset">Reset</button>
         <button id="isa-upload-btn" type="button">Upload Dataset</button>
         <input id="isa-upload-input" type="file" accept=".json,application/json" hidden />
+        <div class="isa-action-btns">
+          <button id="isa-reset" type="reset">Reset</button>
+          <button type="submit">Search</button>
+        </div>
         <span id="isa-status" class="isa-status" role="status" aria-live="polite">Loading ./index.min.json…</span>
       </div>
     </form>
@@ -107,11 +115,12 @@
         <table class="isa-table">
           <thead>
             <tr>
-              <th>id</th>
-              <th>bitness</th>
-              <th>context</th>
-              <th>port_tree</th>
-              <th>package</th>
+              <th title="Software component perspective">context</th>
+              <th title="Authoritative ID">authoritative_id</th>
+              <th title="Memory bit width">bitness</th>
+              <th title="Integer bit order">endianness</th>
+              <th title="Repository ID">port_tree</th>
+              <th title="Package manifest ID">package</th>
             </tr>
           </thead>
           <tbody id="isa-tbody"></tbody>
