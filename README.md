@@ -15,21 +15,24 @@ So we built an index.
 ```console
 % for i in {1..3}; do jq --argjson r "$(shuf -i 0-2147483647 -n 1)" '.[$r % length]' index.min.json; done
 {
-  "bitness": 64,
-  "context": "Swift",
-  "id": "arm64e",
-  "package": "arm64e"
+  "context": "Kali Linux",
+  "authoritative_id": "armv7",
+  "bitness": 32,
+  "endianness": "LE",
+  "port_tree": "armhf",
+  "package": "armhf"
 }
 {
+  "context": "LLVM",
+  "authoritative_id": "loongarch64",
   "bitness": 64,
-  "context": "Homebrew",
-  "id": "x86_64",
-  "package": "x86_64"
+  "endianness": "LE",
+  "port_tree": "loongarch64",
+  "package": "loongarch64"
 }
 {
-  "bitness": 64,
-  "context": "Java",
-  "id": "jvm",
+  "context": "Go",
+  "authoritative_id": "chipset-independent",
   "package": "any"
 }
 ```
@@ -40,11 +43,25 @@ So we built an index.
 % jq 'map(select(.context | ascii_downcase | contains("dragonfly")))' index.min.json
 [
   {
-    "bitness": 64,
     "context": "DragonFly BSD",
-    "id": "x86_64",
-    "package": "x86_64",
-    "port_tree": "x86_64"
+    "authoritative_id": "chipset-independent",
+    "package": "DragonFly:*"
+  },
+  {
+    "context": "DragonFly BSD",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "DragonFly:*:i386"
+  },
+  {
+    "context": "DragonFly BSD",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64",
+    "package": "DragonFly:*:x86_64"
   }
 ]
 ```
@@ -53,16 +70,20 @@ So we built an index.
 % jq 'map(select(.bitness == 64) | select(.context | ascii_downcase | contains("rust"))) [:2]' index.min.json
 [
   {
-    "bitness": 64,
     "context": "Rust",
-    "id": "aarch64",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "aarch64",
     "package": "aarch64"
   },
   {
-    "bitness": 64,
     "context": "Rust",
-    "id": "bpf",
-    "package": "bpfel-unknown-none"
+    "authoritative_id": "aarch64_be",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "aarch64_be",
+    "package": "aarch64_be"
   }
 ]
 ```
