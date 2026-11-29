@@ -20,12 +20,12 @@
                 "OpenBSD",
                 "RHEL",
                 "TAR",
-                "ZIP"
+                "ZIP",
                 "clang",
                 "gcc",
                 "iOS",
                 "macOS",
-                "uname",
+                "uname"
             ]
         },
         "authoritative_id": {
@@ -38,7 +38,7 @@
         },
         "bitness": {
             "description": "Memory bit width",
-            "type": "number",
+            "type": "integer",
             "examples": [
                 16,
                 32,
@@ -60,10 +60,10 @@
                 "aarch64",
                 "amd64",
                 "arm64",
-                "i686"
+                "i686",
                 "loongarch64",
                 "riscv64",
-                "x86_64",
+                "x86_64"
             ]
         },
         "package": {
@@ -78,18 +78,17 @@
                 "any",
                 "arm64",
                 "i686",
-                "loongarch64"
+                "loongarch64",
                 "noarch",
                 "riscv64",
                 "universal",
-                "x64"
-                "x86_64",
+                "x64",
+                "x86_64"
             ]
         }
     },
     "required": [
         "authoritative_id",
-        "bitness",
         "context",
         "package"
     ]
