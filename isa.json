@@ -88,9 +88,9 @@
         }
     },
     "required": [
+        "authoritative_id",
         "bitness",
         "context",
-        "id",
         "package"
     ]
 }
