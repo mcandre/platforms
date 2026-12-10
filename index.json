@@ -169,7 +169,7 @@
     "package": "x86_64"
   },
   {
-    "context": "AIX",
+    "context": "AIX (installp)",
     "authoritative_id": "80386",
     "bitness": 32,
     "endianness": "LE",
@@ -177,7 +177,7 @@
     "package": "i386"
   },
   {
-    "context": "AIX",
+    "context": "AIX (installp)",
     "authoritative_id": "ROMP",
     "bitness": 32,
     "endianness": "BE",
@@ -185,12 +185,7 @@
     "package": "romp"
   },
   {
-    "context": "AIX",
-    "authoritative_id": "chipset-independent",
-    "package": "noarch"
-  },
-  {
-    "context": "AIX",
+    "context": "AIX (installp)",
     "authoritative_id": "ppc",
     "bitness": 32,
     "endianness": "BE",
@@ -198,7 +193,7 @@
     "package": "ppc"
   },
   {
-    "context": "AIX",
+    "context": "AIX (installp)",
     "authoritative_id": "ppc64",
     "bitness": 64,
     "endianness": "BE",
@@ -206,12 +201,33 @@
     "package": "ppc"
   },
   {
-    "context": "AIX",
+    "context": "AIX (installp)",
     "authoritative_id": "s390x",
     "bitness": 64,
     "endianness": "BE",
     "port_tree": "s390x",
     "package": "s390x"
+  },
+  {
+    "context": "AIX (rpm)",
+    "authoritative_id": "chipset-independent",
+    "package": "noarch"
+  },
+  {
+    "context": "AIX (rpm)",
+    "authoritative_id": "ppc",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "powerpc",
+    "package": "ppc"
+  },
+  {
+    "context": "AIX (rpm)",
+    "authoritative_id": "ppc64",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "powerpc",
+    "package": "ppc64"
   },
   {
     "context": "ALT Linux",
@@ -1094,8 +1110,8 @@
     "authoritative_id": "ppc",
     "bitness": 32,
     "endianness": "BE",
-    "port_tree": "powerpc",
-    "package": "powerpc"
+    "port_tree": "ppc",
+    "package": "ppc"
   },
   {
     "context": "ArchPOWER",
@@ -4950,8 +4966,8 @@
     "authoritative_id": "ppc64le",
     "bitness": 64,
     "endianness": "LE",
-    "port_tree": "powerpc64",
-    "package": "powerpc64"
+    "port_tree": "powerpc64le",
+    "package": "powerpc64le"
   },
   {
     "context": "FPC",
@@ -9537,7 +9553,7 @@
     "authoritative_id": "ppc64",
     "bitness": 64,
     "endianness": "BE",
-    "port_tree": "evbppc",
+    "port_tree": "macppc",
     "package": "powerpc64"
   },
   {
