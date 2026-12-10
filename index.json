@@ -4473,6 +4473,22 @@
     "package": "Tensilica Xtensa"
   },
   {
+    "context": "EdgeBSD",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "i386"
+  },
+  {
+    "context": "EdgeBSD",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "x86_64"
+  },
+  {
     "context": "Elm",
     "authoritative_id": "chipset-independent",
     "package": "any"
@@ -8454,11 +8470,6 @@
   },
   {
     "context": "MINIX",
-    "authoritative_id": "chipset-independent",
-    "package": "noarch"
-  },
-  {
-    "context": "MINIX",
     "authoritative_id": "sparc",
     "bitness": 32,
     "endianness": "BE",
@@ -8472,11 +8483,6 @@
     "endianness": "LE",
     "port_tree": "earm",
     "package": "earm"
-  },
-  {
-    "context": "MINIX 3",
-    "authoritative_id": "chipset-independent",
-    "package": "noarch"
   },
   {
     "context": "MINIX 3",
@@ -9111,11 +9117,6 @@
   },
   {
     "context": "MirOS",
-    "authoritative_id": "chipset-independent",
-    "package": "noarch"
-  },
-  {
-    "context": "MirOS",
     "authoritative_id": "i686",
     "bitness": 32,
     "endianness": "LE",
@@ -9470,11 +9471,6 @@
     "endianness": "BE",
     "port_tree": "evbarm",
     "package": "earmv7hfeb"
-  },
-  {
-    "context": "NetBSD",
-    "authoritative_id": "chipset-independent",
-    "package": "noarch"
   },
   {
     "context": "NetBSD",
@@ -14390,11 +14386,6 @@
     "endianness": "LE",
     "port_tree": "x86_64",
     "package": "x86_64"
-  },
-  {
-    "context": "SmartOS",
-    "authoritative_id": "chipset-independent",
-    "package": "any"
   },
   {
     "context": "SmartOS",
@@ -19681,6 +19672,30 @@
     "bitness": 64,
     "endianness": "LE",
     "port_tree": "x86_64",
+    "package": "x86_64"
+  },
+  {
+    "context": "smolBSD",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "evbarm",
+    "package": "aarch64"
+  },
+  {
+    "context": "smolBSD",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "i386"
+  },
+  {
+    "context": "smolBSD",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
     "package": "x86_64"
   },
   {
