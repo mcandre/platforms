@@ -13,7 +13,7 @@ So we built an index.
 ## Random Sample
 
 ```console
-% for i in {1..3}; do jq --argjson r "$(shuf -i 0-2147483647 -n 1)" '.[$r % length]' index.min.json; done
+% for i in {1..3}; do jq --argjson r "$(shuf -i 0-2147483647 -n 1)" '.[$r % length]' index.json; done
 {
   "context": "Kali Linux",
   "authoritative_id": "armv7",
@@ -40,7 +40,7 @@ So we built an index.
 ## Search
 
 ```console
-% jq 'map(select(.context | ascii_downcase | contains("dragonfly")))' index.min.json
+% jq 'map(select(.context | ascii_downcase | contains("dragonfly")))' index.json
 [
   {
     "context": "DragonFly BSD",
@@ -67,7 +67,7 @@ So we built an index.
 ```
 
 ```console
-% jq 'map(select(.bitness == 64) | select(.context | ascii_downcase | contains("rust"))) [:2]' index.min.json
+% jq 'map(select(.bitness == 64) | select(.context | ascii_downcase | contains("rust"))) [:2]' index.json
 [
   {
     "context": "Rust",
