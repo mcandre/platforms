@@ -5841,6 +5841,19 @@
     "package": "amd64"
   },
   {
+    "context": "FuryBSD",
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
+  },
+  {
+    "context": "FuryBSD",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "FreeBSD:*:amd64"
+  },
+  {
     "context": "GEOS",
     "authoritative_id": "6502",
     "bitness": 8,
@@ -6176,16 +6189,8 @@
   },
   {
     "context": "GhostBSD",
-    "authoritative_id": "aarch64",
-    "bitness": 64,
-    "endianness": "LE",
-    "port_tree": "arm64",
-    "package": "FreeBSD:*:aarch64"
-  },
-  {
-    "context": "GhostBSD",
     "authoritative_id": "chipset-independent",
-    "package": "FreeBSD:*"
+    "package": "GhostBSD:*"
   },
   {
     "context": "GhostBSD",
@@ -6193,7 +6198,7 @@
     "bitness": 64,
     "endianness": "LE",
     "port_tree": "amd64",
-    "package": "FreeBSD:*:amd64"
+    "package": "GhostBSD:*:amd64"
   },
   {
     "context": "Gleam",
@@ -10002,16 +10007,16 @@
   },
   {
     "context": "NomadBSD",
-    "authoritative_id": "aarch64",
-    "bitness": 64,
-    "endianness": "LE",
-    "port_tree": "arm64",
-    "package": "FreeBSD:*:aarch64"
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
   },
   {
     "context": "NomadBSD",
-    "authoritative_id": "chipset-independent",
-    "package": "FreeBSD:*"
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "FreeBSD:*:i386"
   },
   {
     "context": "NomadBSD",
@@ -10431,16 +10436,16 @@
   },
   {
     "context": "OPNsense",
-    "authoritative_id": "armv7",
-    "bitness": 32,
-    "endianness": "LE",
-    "port_tree": "arm",
-    "package": "FreeBSD:*:armv7"
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
   },
   {
     "context": "OPNsense",
-    "authoritative_id": "chipset-independent",
-    "package": "FreeBSD:*"
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "FreeBSD:*:i386"
   },
   {
     "context": "OPNsense",
@@ -10831,7 +10836,7 @@
   {
     "context": "OpenBSD",
     "authoritative_id": "chipset-independent",
-    "package": "noarch"
+    "package": "*"
   },
   {
     "context": "OpenBSD",
@@ -11362,6 +11367,27 @@
     "context": "PC DOS",
     "authoritative_id": "chipset-independent",
     "package": "noarch"
+  },
+  {
+    "context": "PC-BSD",
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
+  },
+  {
+    "context": "PC-BSD",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "FreeBSD:*:i386"
+  },
+  {
+    "context": "PC-BSD",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "FreeBSD:*:amd64"
   },
   {
     "context": "PCLinuxOS",
@@ -15589,6 +15615,19 @@
     "package": "amd64"
   },
   {
+    "context": "TrueOS",
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
+  },
+  {
+    "context": "TrueOS",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "FreeBSD:*:amd64"
+  },
+  {
     "context": "TypeScript",
     "authoritative_id": "chipset-independent",
     "package": "any"
@@ -16867,6 +16906,43 @@
     "endianness": "BE",
     "port_tree": "m68k",
     "package": "m68k"
+  },
+  {
+    "context": "XigmaNAS",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "arm64",
+    "package": "FreeBSD:*:aarch64"
+  },
+  {
+    "context": "XigmaNAS",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "arm",
+    "package": "FreeBSD:*:armv7"
+  },
+  {
+    "context": "XigmaNAS",
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
+  },
+  {
+    "context": "XigmaNAS",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "FreeBSD:*:i386"
+  },
+  {
+    "context": "XigmaNAS",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "FreeBSD:*:amd64"
   },
   {
     "context": "Xtend",
@@ -18714,14 +18790,6 @@
   },
   {
     "context": "helloSystem",
-    "authoritative_id": "aarch64",
-    "bitness": 64,
-    "endianness": "LE",
-    "port_tree": "arm64",
-    "package": "FreeBSD:*:aarch64"
-  },
-  {
-    "context": "helloSystem",
     "authoritative_id": "chipset-independent",
     "package": "FreeBSD:*"
   },
@@ -18949,6 +19017,19 @@
     "endianness": "LE",
     "port_tree": "x86_64",
     "package": "x86_64"
+  },
+  {
+    "context": "m0n0wall",
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
+  },
+  {
+    "context": "m0n0wall",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "FreeBSD:*:i386"
   },
   {
     "context": "macOS",
@@ -19472,6 +19553,14 @@
   },
   {
     "context": "pfSense",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "FreeBSD:*:i386"
+  },
+  {
+    "context": "pfSense",
     "authoritative_id": "x86-64",
     "bitness": 64,
     "endianness": "LE",
@@ -19530,6 +19619,27 @@
     "endianness": "LE",
     "port_tree": "x86_64",
     "package": "x86_64"
+  },
+  {
+    "context": "ravynOS",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "arm64",
+    "package": "FreeBSD:*:aarch64"
+  },
+  {
+    "context": "ravynOS",
+    "authoritative_id": "chipset-independent",
+    "package": "FreeBSD:*"
+  },
+  {
+    "context": "ravynOS",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "FreeBSD:*:amd64"
   },
   {
     "context": "rc",
