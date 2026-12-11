@@ -1580,7 +1580,7 @@
     "bitness": 32,
     "endianness": "LE",
     "port_tree": "armv7",
-    "package": "armv7"
+    "package": "arm"
   },
   {
     "context": "Bitrig",
@@ -10807,7 +10807,7 @@
     "bitness": 64,
     "endianness": "LE",
     "port_tree": "arm64",
-    "package": "arm64"
+    "package": "aarch64"
   },
   {
     "context": "OpenBSD",
@@ -10831,7 +10831,7 @@
     "bitness": 32,
     "endianness": "LE",
     "port_tree": "armv7",
-    "package": "armv7"
+    "package": "arm"
   },
   {
     "context": "OpenBSD",
