@@ -9864,8 +9864,400 @@
   },
   {
     "context": "Nix",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "aarch64-darwin",
+    "package": "aarch64-darwin"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "aarch64-freebsd",
+    "package": "aarch64-freebsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "aarch64-linux",
+    "package": "aarch64-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "aarch64-netbsd",
+    "package": "aarch64-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "aarch64_be",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "aarch64_be-linux",
+    "package": "aarch64_be-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv5te",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv5tel-linux",
+    "package": "armv5tel-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv6",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv6l-linux",
+    "package": "armv6l-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv6",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv6l-netbsd",
+    "package": "armv6l-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv7a-darwin",
+    "package": "armv7a-darwin"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv7a-linux",
+    "package": "armv7a-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv7a-netbsd",
+    "package": "armv7a-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv7l-linux",
+    "package": "armv7l-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armv7l-netbsd",
+    "package": "armv7l-netbsd"
+  },
+  {
+    "context": "Nix",
     "authoritative_id": "chipset-independent",
     "package": "any"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i686-cygwin",
+    "package": "i686-cygwin"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i686-darwin",
+    "package": "i686-darwin"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i686-freebsd",
+    "package": "i686-freebsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i686-linux",
+    "package": "i686-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i686-netbsd",
+    "package": "i686-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i686-openbsd",
+    "package": "i686-openbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i686-windows",
+    "package": "i686-windows"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "loongarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "loongarch64-linux",
+    "package": "loongarch64-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "m68k",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "m68k-linux",
+    "package": "m68k-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "m68k",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "m68k-netbsd",
+    "package": "m68k-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "mips",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "mips-linux",
+    "package": "mips-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "mips64",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "mips64-linux",
+    "package": "mips64-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "mips64el",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "mips64el-linux",
+    "package": "mips64el-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "mipsel",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "mipsel-linux",
+    "package": "mipsel-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "mipsel",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "mipsel-netbsd",
+    "package": "mipsel-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "ppc",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "powerpc-linux",
+    "package": "powerpc-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "ppc",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "powerpc-netbsd",
+    "package": "powerpc-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "ppc64",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "powerpc64-linux",
+    "package": "powerpc64-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "ppc64le",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "powerpc64le-linux",
+    "package": "powerpc64le-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "riscv32",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "riscv32-linux",
+    "package": "riscv32-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "riscv32",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "riscv32-netbsd",
+    "package": "riscv32-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "riscv64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "riscv64-linux",
+    "package": "riscv64-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "riscv64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "riscv64-netbsd",
+    "package": "riscv64-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "s390",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "s390-linux",
+    "package": "s390-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "s390x",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "s390x-linux",
+    "package": "s390x-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "wasm32",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "wasm32-wasi",
+    "package": "wasm32-wasi"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "wasm64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "wasm64-wasi",
+    "package": "wasm64-wasi"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-cygwin",
+    "package": "x86_64-cygwin"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-darwin",
+    "package": "x86_64-darwin"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-freebsd",
+    "package": "x86_64-freebsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-linux",
+    "package": "x86_64-linux"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-netbsd",
+    "package": "x86_64-netbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-openbsd",
+    "package": "x86_64-openbsd"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-redox",
+    "package": "x86_64-redox"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-solaris",
+    "package": "x86_64-solaris"
+  },
+  {
+    "context": "Nix",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64-windows",
+    "package": "x86_64-windows"
   },
   {
     "context": "NixOS",
@@ -9903,6 +10295,14 @@
     "endianness": "LE",
     "port_tree": "i686-linux",
     "package": "i686-linux"
+  },
+  {
+    "context": "NixOS",
+    "authoritative_id": "loongarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "loongarch64-linux",
+    "package": "loongarch64-linux"
   },
   {
     "context": "NixOS",
