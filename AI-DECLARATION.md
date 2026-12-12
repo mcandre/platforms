@@ -7,4 +7,4 @@ This format is based on [AI-DECLARATION.md](https://ai-declaration.md/en/0.1.1).
 
 ## Notes
 
-- Google Gemini, Faulty Mind Reader
+- [Google Gemini](https://share.gemini.google/xMxEixs3n7As), Faulty Mind Reader
