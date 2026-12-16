@@ -3926,6 +3926,19 @@
     "package": "amd64"
   },
   {
+    "context": "DilOS",
+    "authoritative_id": "chipset-independent",
+    "package": "all"
+  },
+  {
+    "context": "DilOS",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "amd64"
+  },
+  {
     "context": "Dlang",
     "authoritative_id": "aarch64",
     "bitness": 64,
