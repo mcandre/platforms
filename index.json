@@ -14873,11 +14873,6 @@
   },
   {
     "context": "Solus",
-    "authoritative_id": "chipset-independent",
-    "package": "noarch"
-  },
-  {
-    "context": "Solus",
     "authoritative_id": "x86-64",
     "bitness": 64,
     "endianness": "LE",
